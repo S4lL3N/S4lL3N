@@ -1,12 +1,18 @@
+
 - 👋 Hi, I’m @S4lL3N
+
 ## Stats
-![Your Repository's Stats](https://github-readme-stats.vercel.app/api?username=S4lL3N&show_icons=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=S4lL3N&show_icons=true&theme=blue-green)
+
 ## Languages
-![Your Repository's Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=S4lL3N&theme=blue-green)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=S4lL3N&theme=blue-green&layout=compact)
+
 ## Profile Counter
 ![Profile View Counter](https://komarev.com/ghpvc/?username=S4lL3N)
-## Random Joke:
+
+## Random Joke
 ![Jokes Card](https://readme-jokes.vercel.app/api)
+
 
 <!-- Markdown -->
 <!---
